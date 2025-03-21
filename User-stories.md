@@ -9,6 +9,6 @@
 7. As an artist, I want to use transformation tools (scale, rotate, translate) on vector objects so that I can easily adjust my drawings.
 8. As an animator, I want to apply tweening between keyframes so that the motion in my animation appears smooth and natural.
 9. As a beginner, I want an intuitive and user-friendly interface so that I can learn and use the software quickly without a steep learning curve.
-10. As a user, I want to import pictures to use in my animations.
-11. As a beginner, I want to have good tutorials on how to use the program.
-12. As a developer, I want to have an extensive documentation in order to be able to understand the scripting language and its integration.
+10. As a user, I want to import pictures to use in my animations so that I don't have to draw everything from scratch.
+11. As a beginner, I want to have good tutorials on how to use the program so that I can easily get started with it.
+12. As a developer, I want to have an extensive documentation so that I can understand the scripting language and its integration.
