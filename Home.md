@@ -13,3 +13,5 @@ Below are the wiki links for each of the software development process tasks in t
 ## Documentation
 
 Documentation will be available for every version once it is completed.
+
+[Drawing documentation](https://github.com/Androidus2/MDSProject/wiki/Drawing)
