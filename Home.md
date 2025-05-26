@@ -17,3 +17,5 @@ Documentation will be available for every version once it is completed.
 [Drawing documentation](https://github.com/Androidus2/MDSProject/wiki/Drawing)
 
 [First animation iteration documentation](https://github.com/Androidus2/MDSProject/wiki/First-animation-iteration)
+
+[How to use the test system](https://github.com/Androidus2/MDSProject/wiki/How-to-use-the-test-system)
