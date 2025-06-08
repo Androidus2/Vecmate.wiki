@@ -10,7 +10,7 @@ Other models used:
 ![Layer-Improvements-Copilot](https://github.com/user-attachments/assets/1c7a6d62-2b29-4485-b9bf-a18e8cfc647e)
 
 ![UI-Improvements-Copilot](https://github.com/user-attachments/assets/9ef1819f-c626-48f5-a886-110c2fee96af)
-![Error-Fixing-Copilot](https://github.com/copilot.png)
+![Error-Fixing-Copilot](https://github.com/user-attachments/assets/4eef4e49-ee34-4cfa-bb8f-2519bcd3f867)
 
 - Deepseek
 
