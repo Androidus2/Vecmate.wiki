@@ -17,7 +17,7 @@ Other models used:
 
 ![image](https://github.com/user-attachments/assets/03c36fe8-4d52-4ba7-ac62-4adc7b25e940)
 
--ChatGPT
+- ChatGPT
 
 [Testing system](https://chatgpt.com/share/68458c16-21d0-8007-a81e-dbb8ab468059)
 
