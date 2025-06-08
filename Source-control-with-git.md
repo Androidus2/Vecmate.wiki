@@ -24,6 +24,6 @@ We had quite a lot of pull requests, which can be seen in the Pull requests tab.
 
 ### At least 10 commits:
 
-This can easily be seen in the code tab. At the time of writing, we have 77 commits, but there will probably be more when the projected is presented.
+This can easily be seen in the code tab. At the time of writing, we have 77 commits, but there will probably be more when the project is presented.
 
 ![image](https://github.com/user-attachments/assets/10711e5d-1022-4bf1-a10b-4af813b2176e)
