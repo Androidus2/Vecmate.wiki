@@ -1,5 +1,3 @@
-# Source control with git
-
 During the development process, we used git and GitHub to manage our files. The current repository is the one which was used. 
 
 Since we worked as team, we had to establish some workflow. Branches were created whenever starting a task. After finishing the task, a PR was made and merged. After that, the branch was deleted. This workflow allowed us to have smaller PR's, which (for the most part), helped us avoid merge conflicts. There were still a few cases when that happened, but that was resolved using "git merge".
