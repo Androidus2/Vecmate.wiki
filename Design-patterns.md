@@ -6,7 +6,7 @@ The Singleton we needed, since we have a drawing manager and there should only b
 
 
 ## 2. Command Pattern
-Our project uses the Command pattern for drawing operations, particularly for undo/redo and copy/paste/cut operations.
+We use the Command pattern for drawing operations, particularly for undo/redo and copy/paste/cut operations.
 
 ### Core Components
 
