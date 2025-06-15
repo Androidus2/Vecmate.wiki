@@ -1,6 +1,6 @@
 ## Description
 
-This project aims to make a vector based animation software with scripting support, which can natively export to WebAssembly, Gif or mp4. Thus, it doubles down as a game making tool.
+This project aims to make a vector based drawing and animating software, which can natively export to Web, Gif or mp4.
 
 ## MDS Software development process
 
@@ -33,3 +33,10 @@ Documentation will be available for every version once it is completed.
 [First animation iteration documentation](https://github.com/Androidus2/MDSProject/wiki/First-animation-iteration)
 
 [How to use the test system](https://github.com/Androidus2/MDSProject/wiki/How-to-use-the-test-system)
+
+## Team
+
+- [Turculeț Alexandru-Ioan](https://github.com/Androidus2)
+- [Turcu Filip Ianis](https://github.com/DoubleF9)
+- [Vasile Daria Gabriela](https://github.com/daria-gabriela)
+- [Borozan George](https://github.com/Geutzzu)
