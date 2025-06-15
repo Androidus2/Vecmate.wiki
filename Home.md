@@ -24,6 +24,8 @@ Below are the wiki links for each of the software development process tasks in t
 
 [Prompt engineering](https://github.com/Androidus2/MDSProject/wiki/Prompt-engineering)
 
+[Demo](https://github.com/Androidus2/MDSProject/wiki/Demo)
+
 ## Documentation
 
 Documentation will be available for every version once it is completed.
