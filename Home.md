@@ -4,7 +4,7 @@ This project aims to make a vector based drawing and animating software, which c
 
 ## MDS Software development process
 
-Below are the wiki links for each of the software development process tasks in the MDS project (WIP):
+Below are the wiki links for each of the software development process tasks in the MDS project:
 
 [User Stories](https://github.com/Androidus2/MDSProject/wiki/User-stories)
 
