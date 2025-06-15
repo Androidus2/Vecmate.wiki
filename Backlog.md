@@ -7,5 +7,5 @@ We will separate the project's development into multiple sprints, each with a 2 
 ## Entire notion board:
 ![image](https://github.com/user-attachments/assets/bf832e23-7560-4727-9afd-fbc6c30e439d)
 
-## Sprint 1:
-![image](https://github.com/user-attachments/assets/0725c170-7bee-4987-b4d5-604d4a69d4eb)
+## Final notion board (after 3 sprints):
+![image](https://github.com/user-attachments/assets/3c903129-f6b2-45ee-bed1-21c0ceb53388)
