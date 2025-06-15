@@ -2,4 +2,10 @@ Note: The demo was recorded on Windows 10, since the only person on our team cap
 
 ![image](https://github.com/user-attachments/assets/4ed5ca7b-2fb0-4110-9c2a-a576bae50aa7)
 
+Video (it's clickable):
+
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/0-h-3OkDJSk/0.jpg)](http://www.youtube.com/watch?v=0-h-3OkDJSk "Vecmate demo")
+
 Link to demo video:
+
+In case the above doesn't work, you can also click [here](https://www.youtube.com/watch?v=0-h-3OkDJSk).
